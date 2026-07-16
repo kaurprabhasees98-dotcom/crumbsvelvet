@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet Crumbs Café | Premium & Luxury Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="mouse-glow" id="mouseGlow"></div>
+
+    <div class="preloader" id="preloader">
+        <div class="loader-content">
+            <h1 class="loader-logo">Velvet Crumbs</h1>
+            <div class="loader-bar"><span></span></div>
+        </div>
+    </div>
+
+    <!-- ==========================
+        HEADER / NAVBAR
+========================== -->
+
+    <nav class="navbar">
+
+        <div class="nav-logo">
+            <img src="images/logo2.png" alt="Velvet Crumbs Logo">
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <!-- Navigation -->
+
+        <ul class="nav-links" id="navLinks">
+
+            <li>
+                <a href="#hero" class="active">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="#about">
+                    Our Story
+                </a>
+            </li>
+
+            <li>
+                <a href="#menu">
+                    The Menu
+                </a>
+            </li>
+
+            <li>
+                <a href="#experience">
+                    Experience
+                </a>
+            </li>
+
+            <li>
+                <a href="#contact">
+                    Visit Us
+                </a>
+            </li>
+
+            <!-- Mobile Button -->
+
+            <li class="mobile-btn">
+
+                <a href="#contact" class="btn btn-primary">
+
+                    Reserve a Table
+
+                </a>
+
+            </li>
+
+        </ul>
+
+        <!-- Desktop Button -->
+
+        <a href="#contact" class="btn btn-nav desktop-btn">
+
+            Reserve a Table
+
+        </a>
+
+    </nav>
+
+    <header id="hero" class="hero-section">
+        <div class="hero-bg" id="heroBg"></div>
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle">EST. 2024</p>
+            <h1 class="hero-title">Where Every Crumb<br>Tells a Delicious Story</h1>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#contact" class="btn btn-secondary">Visit Us</a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <span>Scroll to Discover</span>
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <section id="about" class="about-section scroll-reveal">
+        <div class="container split-layout">
+            <div class="about-image-wrapper">
+                <div class="about-img-bg"></div>
+                <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=800"
+                    alt="Luxury Cafe Ambiance" class="about-img">
+            </div>
+            <div class="about-text-content">
+                <span class="section-tag">Our Philosophy</span>
+                <h2 class="section-title">A Symphony of Warmth & Elegance</h2>
+                <p class="section-desc">
+                    Velvet Crumbs is where handcrafted artisan desserts, masterfully roasted premium coffee, and
+                    unforgettable sensory moments seamlessly come together. Every recipe is a legacy, baked fresh daily
+                    with vintage passion and modern culinary artistry.
+                </p>
+                <a href="#menu" class="btn btn-link">Discover Our Craft <i class="fa-solid fa-arrow-right-long"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section scroll-reveal">
+
+        <div class="container">
+
+            <div class="text-center">
+
+                <span class="section-tag">
+                    Curated Selections
+                </span>
+
+                <h2 class="section-title">
+                    The Signature Menu
+                </h2>
+
+                <p class="menu-subtitle">
+                    Crafted daily using premium ingredients, every creation reflects
+                    our passion for artisan baking and specialty coffee.
+                </p>
+
+            </div>
+
+
+            <div class="featured-menu">
+
+                <div class="featured-image">
+
+                    <img src="images/sigmenu1.png">
+
+                </div>
+
+                <div class="featured-content">
+
+                    <span class="featured-tag">
+                        Chef's Favourite
+                    </span>
+
+                    <h3>
+                        Velvet Crimson Gateau
+                    </h3>
+
+                    <p>
+                        Layers of rich cocoa velvet sponge paired with signature vanilla bean infused cream cheese,
+                        finished with Belgian chocolate ganache.
+                    </p>
+
+                    <div class="featured-bottom">
+
+                        <div class="featured-price">
+                            $12
+                        </div>
+
+                        <a href="#" class="btn btn-primary">
+                            Order Now
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="mini-grid">
+
+                <div class="mini-card">
+
+                    <img src="images/rosecroosiont.png">
+
+                    <h4>Pistachio Rose Croissant</h4>
+
+                    <span>$8</span>
+
+                </div>
+
+                <div class="mini-card">
+
+                    <img src="images/gold_dust_MOcha.png">
+
+                    <h4>Gold Dust Mocha</h4>
+
+                    <span>$7</span>
+
+                </div>
+
+                <div class="mini-card">
+
+                    <img src="images/blueberryceesecake.png">
+
+                    <h4>Blueberry Cheesecake</h4>
+
+                    <span>$9</span>
+
+                </div>
+
+            </div>
+
+
+            <div class="menu-button">
+
+                <a href="#" class="btn btn-primary">
+
+                    Explore Full Menu
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="chef-section scroll-reveal">
+        <div class="container split-layout">
+
+            <div>
+
+                <span class="section-tag">
+                    Chef's Selection
+                </span>
+
+                <h2 class="section-title">
+                    Our Seasonal Favorites
+                </h2>
+
+                <p class="section-desc">
+                    Every season our pastry chefs create exclusive handcrafted desserts and beverages inspired by
+                    premium ingredients sourced from around the world. Available for a limited time only.
+                </p>
+
+                <a href="#" class="btn btn-secondary">
+                    Explore Seasonal Menu
+                </a>
+
+            </div>
+
+            <div class="chef-image">
+
+                <img src="images/chefspl.png" alt="Chef Special">
+
+            </div>
+
+        </div>
+    </section>
+    <section class="features-section scroll-reveal">
+
+        <div class="container">
+
+            <div class="text-center">
+
+                <span class="section-tag">
+                    Why Choose Us
+                </span>
+
+                <h2 class="section-title">
+                    Crafted With Purpose
+                </h2>
+
+            </div>
+
+            <div class="features-grid">
+
+                <div class="feature-card">
+
+                    <i class="fa-solid fa-mug-hot"></i>
+
+                    <h3>Premium Coffee</h3>
+
+                    <p>
+                        Single-origin beans roasted in small batches.
+                    </p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <i class="fa-solid fa-cake-candles"></i>
+
+                    <h3>Fresh Daily</h3>
+
+                    <p>
+                        Every dessert is handcrafted every morning.
+                    </p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    <h3>Luxury Experience</h3>
+
+                    <p>
+                        Designed for slow mornings and elegant evenings.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="gallery-section scroll-reveal">
+
+        <div class="container">
+
+            <div class="text-center">
+
+                <span class="section-tag">
+                    Our Space
+                </span>
+
+                <h2 class="section-title">
+                    Moments Inside Velvet Crumbs
+                </h2>
+
+            </div>
+
+            <div class="gallery-grid">
+
+                <img src="images/gallery.png">
+
+                <img src="images/gallery2.0.png">
+
+                <img src="images/gallery3.0.png">
+
+                <img src="images/gallery4.0.png">
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- =======================
+      STATS SECTION
+======================== -->
+    <section class="stats" id="#experience">
+        <div class="stats-overlay"></div>
+
+        <div class="container">
+
+            <span class="section-subtitle">THE EXPERIENCE</span>
+
+            <h2>Crafted with Absolute Passion</h2>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <h3 class="counter" data-target="250">0</h3>
+                    <span>+</span>
+
+                    <h4>Fresh Bakes Daily</h4>
+
+                    <p>
+                        Every pastry and dessert is handcrafted fresh each
+                        morning using premium ingredients.
+                    </p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 class="counter" data-target="18">0</h3>
+                    <span>+</span>
+
+                    <h4>Specialty Coffee Origins</h4>
+
+                    <p>
+                        Ethically sourced beans from renowned coffee farms
+                        around the world.
+                    </p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 class="counter" data-target="15000">0</h3>
+                    <span>+</span>
+
+                    <h4>Happy Guests Served</h4>
+
+                    <p>
+                        Thousands of memorable café experiences created with
+                        warmth, elegance and exceptional service.
+                    </p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 class="counter" data-target="12">0</h3>
+                    <span>+</span>
+
+                    <h4>Signature Desserts</h4>
+
+                    <p>
+                        Exclusive handcrafted creations inspired by seasonal
+                        flavors and artisanal techniques.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="contact" class="contact-section scroll-reveal">
+        <div class="container split-layout rev">
+            <div class="contact-form-wrapper glass-panel">
+                <span class="section-tag">Reservations</span>
+                <h2 class="section-title">Secure Your Moment</h2>
+                <form class="luxury-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="date" required>
+                        <input type="time" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Book Experience</button>
+                </form>
+            </div>
+            <div class="contact-info-content">
+                <span class="section-tag">Hours & Location</span>
+                <h2 class="section-title">Come Find Us</h2>
+                <p class="info-item"><i class="fa-solid fa-location-dot"></i> 742 Luxury Boulevard, Upper East Side</p>
+                <p class="info-item"><i class="fa-solid fa-clock"></i> Mon - Sun: 07:00 AM - 10:00 PM</p>
+                <p class="info-item"><i class="fa-solid fa-phone"></i> +1 (555) 234-5678</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="luxury-footer">
+        <div class="container footer-content">
+            <div class="footer-logo">Velvet Crumbs</div>
+            <div class="footer-socials">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+            <p class="footer-copyright">&copy; 2026 Velvet Crumbs Café. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
